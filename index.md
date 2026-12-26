@@ -1,6 +1,6 @@
 # Privacy Policy — Scribble & Doodle
 
-_Last updated: 11 November 2026_
+_Last updated: 26 December 2026_
 
 Scribble & Doodle (the "App") is published by **Marlsoft** ("we", "us").
 Contact: marlsoftappdev@gmail.com
@@ -25,7 +25,8 @@ Your progress — stars per level, coin balance, skip count, the date of your la
 daily coin gift, how many ads you have watched today, the order of puzzles in
 your current run — and settings such as sound and haptics are saved **locally on
 your device** using Android's standard local storage (SharedPreferences). This
-data:
+data also includes your daily-doodle streak, any hints bought for a puzzle you
+have not solved yet, and whether the daily reminder is on. It:
 
 - leaves your device only through the Android cloud backup described below,
 - is not readable by us (we have no access mechanism),
@@ -89,6 +90,10 @@ watch a rewarded video. Only the third involves advertising.
 - **Internet** and **Network state** — used by the Google Mobile Ads SDK to fetch
   a rewarded video and to check the consent requirement, and by nothing else in
   the App.
+- **Notifications** — used only for the optional daily reminder. It is off until
+  you turn it on, Android then asks for your permission, and you can turn it off
+  again in the game's Settings. The reminder is created on your device; no
+  messaging service is involved.
 
 The Google Mobile Ads SDK adds the following to the installed app. They belong
 to Google's advertising and Privacy Sandbox support; the App's own code never
